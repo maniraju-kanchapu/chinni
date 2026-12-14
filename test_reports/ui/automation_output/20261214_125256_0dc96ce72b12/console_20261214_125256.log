@@ -1,0 +1,6 @@
+warning: Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly. at https://assets.emergent.sh/scripts/emergent-main.js:55:30
+warning: [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. at https://assets.emergent.sh/scripts/emergent-main.js:55:30
+warning: [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. at https://assets.emergent.sh/scripts/emergent-main.js:55:30
+warning: Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly. at https://assets.emergent.sh/scripts/emergent-main.js:55:30
+REQUEST FAILED: https://cinematic-memories-26--6sske320.preview.emergentagent.com/assets/audio/background-music.mp3 - net::ERR_CONTENT_DECODING_FAILED
+error: Failed to load resource: net::ERR_CONTENT_DECODING_FAILED at https://cinematic-memories-26--6sske320.preview.emergentagent.com/assets/audio/background-music.mp3:0:0

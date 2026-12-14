@@ -1,0 +1,16 @@
+const gallery = [
+  { id: "rose", image: "/assets/photo1.jpeg", caption: "Finally trip complete chesam", date: "14.10.26", tall: true },
+  { id: "window", image: "/assets/photo3.jpeg", caption: "You and Me", date: "11.12.26" },
+  { id: "hands", image: "/assets/photo2.jpeg", caption: "Annual Day", date: "07.03.26", tall: true },
+  { id: "flowers", image: "/assets/photo5.png", caption: "Octopusssss", date: "08.06.26" },
+  { id: "film", image: "/assets/photo6.jpeg", caption: "Beach Day", date: "11.12.26", tall: true },
+  { id: "red", image: "/assets/photo4.jpeg", caption: "Cutest sorry ever", date: "28.04.26", tall: true }
+];
+export default { introText: "A small collection of the moments that made the ordinary feel unforgettable.", heroImage: "https://static.prod-images.emergentagent.com/jobs/27480709-dce5-4165-a6c9-2447bdb31334/images/804c90f798c15725881f23fc168c23e53e84ae77089195daa758b4400fe268ec.jpeg", music: "/assets/Hoyna%20Hoyna%20-%20SenSongsMp3.Co.mp3", gallery, letter: "I don't know if words will ever be enough to describe how special you are.\n\nFrom random conversations to unforgettable memories, every little moment has become something worth keeping. Some memories are small, some are unforgettable, but all of them have a special place.\n\nThis little website is just a tiny reminder of how much you mean.", cards: [
+  { index: "01", title: "Cute Expressions", message: "The way you make me smile in my hard days", color: "#e6b8b9", image: "/assets/loto1.jpeg" },
+  { index: "02", title: "Annual Day", message: "Eppudu nuvu velipothey godava evaritho padali", color: "#d7c7d3", image: "/assets/loto2.jpeg" },
+  { index: "03", title: "Evening walks", message: "These walks and conversations become my habits", color: "#e4c9a8", image: "/assets/loto3.jpeg" },
+  { index: "04", title: "Our Fantasy", message: "-  YOU BEACH ME  - the day our fantasies came true", color: "#c6d0c1", image: "/assets/loto4.jpeg" },
+  { index: "05", title: "Best gifts", message: "This is the first letter that I have recieved LOVED IT", color: "#dbb5c6", image: "/assets/loto6.jpeg" },
+  { index: "06", title: "Manifestations", message: "our first long ride, kidnap, adventure", color: "#d8c1b8", image: "/assets/loto7.jpeg" }
+], links: [{ title: "The soundtrack", description: "A playlist for the in-between moments", url: "https://www.youtube.com/watch?v=BpINyS4k7Uw&list=RDBpINyS4k7Uw&start_radio=1" }, { title: "Our photo album", description: "Proof that we actually leave the house", url: "https://photos.google.com/share/AF1QipPUEbepRz1ASU3BAuKjGoaqNCGcrUZT3hiMBgQQziWhDd8sngQZoU1WGkGaj2zYIA" }, { title: "The letters", description: "Open a letter written just for Chinni", url: "https://openwhenletters.app/c/d8b29a5d-beb6-4769-9e60-a9016137a804/v/566c87cbb50fcf7c1f29ec6db67a568bb97f0d2c4493fa5f3b867df2a3acd100" }, { title: "Surprise for you", description: "A little bouquet waiting on the other side", url: "https://digibouquet.vercel.app/bouquet/3ae590c1-6537-4163-9069-71b2c7ff4d79" }] };

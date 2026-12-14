@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink:#302328; --wine:#843c52; --red:#b94359; --paper:#fff8f3; --blush:#f8dde5; --rose:#efa9bc; --line:rgba(73,52,60,.18); }
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:'DM Sans',sans-serif; -webkit-font-smoothing:antialiased; }
+button, a { font:inherit; }
+button { cursor:pointer; }
+::selection { background:var(--rose); color:var(--ink); }
